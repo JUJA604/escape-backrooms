@@ -1,0 +1,25 @@
+# Unreal generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.vscode/
+
+# Build artifacts
+*.sln
+*.VC.db
+*.opensdf
+*.opendb
+__pycache__/
+*.pyc
+
+# Local user settings
+*.suo
+*.user
+*.userprefs
+*.tmp
+
+# Keep source-controlled project files and config
+!.gitignore
+!.gitattributes
